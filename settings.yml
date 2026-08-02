@@ -1,0 +1,22 @@
+# Minimal SearXNG config for self-hosted local use by the TGICCC
+# collector. The one setting that matters here is enabling the "json"
+# output format — public instances leave this off by default to deter
+# scraping, but since this is your own local instance, it's safe and
+# necessary to turn on for WebIndexCollector to work.
+
+use_default_settings: true
+
+general:
+  instance_name: "TGICCC Local Search"
+
+search:
+  formats:
+    - html
+    - json
+
+server:
+  # A real secret isn't important for a local, non-public instance, but
+  # SearXNG requires this key to be set to something.
+  secret_key: "tgiccc-local-dev-secret-change-if-exposed-publicly"
+  limiter: false
+  image_proxy: false
