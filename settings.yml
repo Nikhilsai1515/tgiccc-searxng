@@ -13,22 +13,27 @@ engines:
     engine: bing
     disabled: false
 
-  - name: mojeek
-    engine: mojeek
+  - name: yandex
+    engine: yandex
+    disabled: false
+
+  - name: qwant
+    engine: qwant
+    disabled: false
+
+  - name: wikipedia
     disabled: false
 
   - name: brave
     disabled: true
-
   - name: google cse
     disabled: true
-
   - name: startpage
     disabled: true
-
   - name: duckduckgo
     disabled: true
-
+  - name: mojeek
+    disabled: true
   - name: wikidata
     disabled: true
 
