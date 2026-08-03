@@ -10,20 +10,14 @@ search:
 
 engines:
   - name: bing
-    engine: bing
     disabled: false
-
   - name: yandex
-    engine: yandex
     disabled: false
-
-  - name: qwant
-    engine: qwant
-    disabled: false
-
   - name: wikipedia
     disabled: false
 
+  - name: qwant
+    disabled: true
   - name: brave
     disabled: true
   - name: google cse
